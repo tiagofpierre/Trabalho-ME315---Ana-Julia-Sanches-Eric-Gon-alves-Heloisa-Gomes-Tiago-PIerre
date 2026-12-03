@@ -1,0 +1,21 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# Publicação (contém registros de deploy)
+rsconnect/
+
+# Arquivos temporários do banco
+*.sqlite.tmp
+*.sqlite-journal
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Nunca versionar currículos reais
+curriculos/
+*.lattes.xml
